@@ -4,7 +4,7 @@ L'état de ta voiture, en mots simples.
 
 ![La voiture de l'appli](voiture.webp)
 
-## [➡️ Télécharger l'appli](https://github.com/Jss-30/-run-ia-auto-appli/releases/download/derniere-version/run-ia-auto.apk)
+## [➡️ Télécharger l'appli](https://github.com/Jss-30/-run-ia-auto-appli/raw/main/run-ia-auto.apk)
 
 Android 7 ou plus récent · 37 Mo · version 32. L'appli n'existe pas encore pour iPhone.
 
